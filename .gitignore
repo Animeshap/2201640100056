@@ -1,0 +1,21 @@
+# Node modules (if any)
+node_modules/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+shortener.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment folders
+env/
+venv/
+.venv/
